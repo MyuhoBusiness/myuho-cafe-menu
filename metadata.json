@@ -1,0 +1,6 @@
+{
+  "name": "Myuho Cafe — Studio Video Promo CFD Ijen",
+  "description": "Toko online & Link Bio resmi Myuho Cafe dengan katalog menu ilustrasi, halaman Harga Mahasiswa (verifikasi KTM/email kampus), keranjang belanja praktis, dan pembayaran QRIS nominal otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

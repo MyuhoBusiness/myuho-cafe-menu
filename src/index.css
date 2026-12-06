@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF9F6;
+    color: #1C1613;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-only visual animations for Coffee Maker Simulator */
+@keyframes myuho-pour-stream {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scaleY(0.4);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0px) scaleY(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(8px) scaleY(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(18px) scaleY(0.5);
+  }
+}
+
+@keyframes myuho-ice-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-44px) rotate(-18deg) scale(0.8);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(3px) rotate(6deg) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes myuho-steam-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.85);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-8px) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px) scale(1.15);
+  }
+}
+
+@keyframes myuho-frother-vortex {
+  0% {
+    transform: rotate(0deg) scale(0.97);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.04);
+  }
+  100% {
+    transform: rotate(360deg) scale(0.97);
+  }
+}
+
+@keyframes myuho-sealer-press {
+  0% {
+    transform: translateY(-24px);
+  }
+  55% {
+    transform: translateY(2px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-myuho-pour {
+  animation: myuho-pour-stream 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-myuho-ice {
+  animation: myuho-ice-drop 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-myuho-steam {
+  animation: myuho-steam-rise 1.4s ease-in-out infinite;
+}
+
+.animate-myuho-vortex {
+  animation: myuho-frother-vortex 0.32s linear infinite;
+}
+
+.animate-myuho-sealer {
+  animation: myuho-sealer-press 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
